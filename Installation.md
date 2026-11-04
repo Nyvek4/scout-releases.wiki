@@ -4,9 +4,10 @@ Scout ne s'installe pas avec un installeur : on dézippe l'archive et on lance l
 
 ## Ce qu'il faut
 
-- Mac : macOS 13 ou plus récent, processeur Apple Silicon. Il n'y a pas d'archive pour les Mac Intel.
+- Mac : macOS 14 ou plus récent, processeur Apple Silicon. Il n'y a pas d'archive pour les Mac Intel.
 - PC : Windows 10 (22H2) ou Windows 11, 64 bits, avec le composant Microsoft Edge WebView2 Runtime (déjà présent sur Windows 11).
-- Le robot Reachy Mini branché en USB, avec son daemon : Reachy Mini Control ou le daemon en ligne de commande. Un seul des deux, jamais les deux. Reachy Mini Control reste ouvert (fenêtre réduite) pendant toute l'animation : le quitter arrête le daemon et Scout perd le robot.
+- Le robot Reachy Mini branché en USB et alimenté. **Reachy Mini Control n'est plus nécessaire** : Scout installe et fait tourner lui-même le pilote du robot (le « daemon »). Si Reachy Mini Control est déjà ouvert, Scout utilise son daemon sans le gérer ; mieux vaut le fermer avant de lancer Scout.
+- Pour le **premier lancement**, une connexion Internet et environ 3 Go libres : Scout télécharge le pilote du robot (jusqu'à 450 Mo sur Mac, environ 235 Mo sur PC) et l'installe dans son dossier de données (environ 1,4 Go). Mesuré sur un Mac Apple Silicon le 04/11 : environ 5 minutes (téléchargement, puis préparation des modules audio et vidéo). Ensuite, le pilote démarre sans réseau.
 - Une connexion Internet pour la conversation, la voix et la vidéo des fiches. Sans réseau, la vidéo est masquée et la fiche reste affichée.
 
 ## Télécharger
@@ -19,25 +20,11 @@ Ouvrir la page « Releases » du dépôt GitHub et télécharger, pour la vers
 
 `<sha7>` désigne les 7 premiers caractères de l'identifiant Git de la version ; le nom exact des fichiers figure sur la page de la release.
 
-## Vérifier l'empreinte
+## Provenance
 
-Placer l'archive et `SHA256SUMS.txt` dans le même dossier.
+Télécharger uniquement depuis la page « Releases » du dépôt, ou depuis le lien transmis par l’équipe technique. L'empreinte de chaque archive est vérifiée par l'équipe technique avant publication : l'opérateur n'a aucune commande à taper.
 
-Sur Mac, dans le Terminal :
-
-```sh
-grep macos SHA256SUMS.txt | shasum -a 256 -c -
-```
-
-La réponse attendue se termine par `OK`.
-
-Sous Windows, dans PowerShell :
-
-```powershell
-Get-FileHash .\Scout-windows-x64-<sha7>.zip -Algorithm SHA256
-```
-
-Comparer la valeur affichée à la ligne `Scout-windows-x64-…` de `SHA256SUMS.txt`. Si elles diffèrent, ne pas lancer l'app et retélécharger l'archive.
+> Réservé à l'équipe technique : `SHA256SUMS.txt` donne l'empreinte SHA-256 de chaque archive (Mac : `shasum -a 256 -c`, Windows : `Get-FileHash`).
 
 ## Installer sur Mac
 
@@ -52,7 +39,7 @@ Ne pas désactiver Gatekeeper.
 
 1. Dézipper **tout** le contenu de l'archive dans un dossier local (pas sur un partage réseau). Le dossier contient `Scout.exe`, `ui\`, `contexts\` et `assets\brand\` : ils doivent rester ensemble.
 2. Lancer `Scout.exe`.
-3. L'exécutable n'est pas signé : au premier lancement, SmartScreen affiche un avertissement. Cliquer sur « Informations complémentaires », puis sur « Exécuter quand même », après avoir vérifié l'empreinte.
+3. L'exécutable n'est pas signé : au premier lancement, SmartScreen affiche un avertissement. Cliquer sur « Informations complémentaires », puis sur « Exécuter quand même ».
 4. Autoriser l'accès à la caméra et au micro si besoin : Paramètres, Confidentialité et sécurité, Caméra puis Microphone, y compris pour les applications de bureau. Une seule application peut tenir la caméra à la fois : fermer Teams, Zoom ou l'app Caméra.
 
 Ne pas distribuer `Scout.exe` seul : sans les dossiers à côté, il est inutilisable.

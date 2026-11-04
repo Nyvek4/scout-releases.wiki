@@ -17,9 +17,9 @@ Le contexte joué pour l'instant est « Animation prompts IA ». Le visiteur m
 ## Le jour de l'animation, en bref
 
 1. Brancher le robot en USB (port direct) et son alimentation ; rien devant la tête.
-2. Vérifier qu'un seul daemon tourne : Reachy Mini Control ou le daemon en ligne de commande, jamais les deux.
-3. Lancer Scout. Placer la fenêtre ADMIN sur l'écran de l'opérateur et la fenêtre Écran sur le moniteur des visiteurs.
-4. Contrôler les voyants de la régie, puis choisir « Animation prompts IA ».
+2. Lancer Scout : il démarre lui-même le pilote du robot (Reachy Mini Control n'est plus nécessaire ; s'il est ouvert, Scout utilise son pilote).
+3. Attendre le voyant « Scout » en « en veille ». La régie s'ouvre sur l'écran de l'opérateur ; avec un deuxième moniteur, l'écran des visiteurs s'ouvre seul dessus, sinon panneau « Écrans », « Ouvrir l'écran public ».
+4. Contrôler les voyants de la régie, puis cliquer sur « Démarrer l'animation » : Scout passe sur « Animation prompts IA » et la caméra s'ouvre.
 5. Garder STOP (Espace) et PANIC (Échap) en tête : voir [Régie](Regie).
 
 ## Versions

@@ -4,7 +4,7 @@ L'écran spectateur est la fenêtre que voient les visiteurs. Il est synchronis�
 
 ## Ouvrir et placer l'écran
 
-Au lancement, seule la régie est ouverte. Pour ouvrir l'écran des visiteurs :
+Au premier lancement, seule la régie est ouverte. Pour ouvrir l'écran des visiteurs :
 
 1. Brancher le moniteur des visiteurs et l'étendre au lieu de dupliquer l'écran de l'opérateur. Sous Windows : Paramètres, Affichage, « Étendre ces affichages ».
 2. Dans la régie, descendre jusqu'au panneau « Écrans » (bas de la colonne de droite) et cliquer sur « Ouvrir l'écran public ». Le voyant « Écrans » de la barre du haut passe à « connecté ».
@@ -43,7 +43,7 @@ Quand le visiteur pose une question, elle apparaît entre guillemets, avec la r�
 
 ## Vidéo
 
-Depuis la régie, « Lancer la vidéo » affiche la vidéo de la fiche à la place du texte. Le visiteur peut aussi la demander à voix haute. Le son sort par l'écran des visiteurs.
+Depuis la régie, « Lancer la vidéo » affiche la vidéo de la fiche à la place du texte. Le visiteur peut aussi la demander à voix haute. La vidéo est muette (lecture automatique) ; Scout se tait quand elle démarre.
 
 ## Carte inconnue
 
