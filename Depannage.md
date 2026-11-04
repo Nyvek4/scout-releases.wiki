@@ -6,7 +6,7 @@ On part du symptôme visible dans la régie. Chaque panne dégrade une seule fon
 
 | Symptôme | Cause probable | Action |
 | --- | --- | --- |
-| Voyant « Scout » en « absent » ; le panneau Scout dit « Daemon absent » | Le daemon du robot ne tourne pas, ou deux daemons se gênent | Lancer Reachy Mini Control, ou le daemon en ligne de commande, jamais les deux (ouvrir Reachy Mini Control arrête un daemon déjà lancé). Patienter 5 s. |
+| Voyant « Scout » en « absent » ; le panneau Scout dit « Daemon absent » | Le daemon du robot ne tourne pas (Reachy Mini Control a été quitté), ou deux daemons se gênent | Relancer Reachy Mini Control et le laisser ouvert, ou le daemon en ligne de commande, jamais les deux (ouvrir Reachy Mini Control arrête un daemon déjà lancé). Scout se reconnecte seul en 10 s au plus, sans redémarrage. |
 | Robot immobile, voyants verts, bandeau « Scout est en veille » | L'animation n'est pas démarrée | Cliquer sur « Démarrer l'animation ». |
 | Robot immobile, bandeau « Arrêt actif » ou « PANIC : contexte gelé » | STOP ou PANIC a été déclenché | Cliquer sur « Réarmer ». Après PANIC, cliquer ensuite sur « Démarrer l'animation ». |
 | Robot immobile, aucun bandeau, animation en cours | Robot endormi | Activer le « Mode expert », puis cliquer sur « Réveiller » dans le panneau Scout. |

@@ -6,7 +6,7 @@ Scout ne s'installe pas avec un installeur : on dézippe l'archive et on lance l
 
 - Mac : macOS 13 ou plus récent, processeur Apple Silicon. Il n'y a pas d'archive pour les Mac Intel.
 - PC : Windows 10 (22H2) ou Windows 11, 64 bits, avec le composant Microsoft Edge WebView2 Runtime (déjà présent sur Windows 11).
-- Le robot Reachy Mini branché en USB, avec son daemon : Reachy Mini Control ou le daemon en ligne de commande. Un seul des deux, jamais les deux.
+- Le robot Reachy Mini branché en USB, avec son daemon : Reachy Mini Control ou le daemon en ligne de commande. Un seul des deux, jamais les deux. Reachy Mini Control reste ouvert (fenêtre réduite) pendant toute l'animation : le quitter arrête le daemon et Scout perd le robot.
 - Une connexion Internet pour la conversation, la voix et la vidéo des fiches. Sans réseau, la vidéo est masquée et la fiche reste affichée.
 
 ## Télécharger
